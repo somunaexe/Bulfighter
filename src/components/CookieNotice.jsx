@@ -9,7 +9,9 @@ const DISMISSED_KEY = 'ram_cookie_notice_dismissed'
 // a one-time, dismissible NOTICE rather than a full consent-gate banner -
 // proportionate to what the site actually does. See Privacy Policy >
 // "Cookies and embedded video" for the full explanation this links to.
-const CookieNotice = () => {
+// reserveChatSpace: the floating chat button sits in the bottom-right corner, so leave room for it instead of
+// letting it cover the "Got it" button.
+const CookieNotice = ({ reserveChatSpace = false }) => {
     const [dismissed, setDismissed] = useState(true)
 
     useEffect(() => {
@@ -39,7 +41,7 @@ const CookieNotice = () => {
             aria-label="Cookie notice"
             className="fixed bottom-0 inset-x-0 z-40 navbar-surface border-t border-black-300"
         >
-            <div className="max-w-7xl mx-auto c-space py-4 flex flex-col sm:flex-row sm:items-center gap-3 text-sm">
+            <div className={`max-w-7xl mx-auto c-space py-4 flex flex-col sm:flex-row sm:items-center gap-3 text-sm ${reserveChatSpace ? 'pb-20 sm:pb-4 sm:pr-24' : ''}`}>
                 <p className="text-white-700 flex-1">
                     We don&apos;t use tracking or advertising cookies. Pressing play on an embedded video loads
                     content from YouTube, which may set its own cookies.{' '}

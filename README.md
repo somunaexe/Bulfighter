@@ -144,6 +144,7 @@ class node_visitor,node_smtp toneIndigo
 ```text
 Bulfighter/
 ├── .github/workflows/      # CI/CD pipelines
+├── chatbot/                # Ezem, the FAQ chatbot (Python service, deployed separately)
 ├── nodemailer-layer/       # AWS Lambda layer for the email/contact backend
 ├── public/                 # Static assets
 ├── src/                    # React application source
@@ -217,6 +218,15 @@ Serves the production build locally.
 npm run lint
 ```
 
+## Ezem, the FAQ chatbot
+
+The home page has a chat icon for **Ezem**, an AI assistant that answers questions about the channel and about
+applying or filming, for example for someone with an upcoming shoot who has a non-urgent question or can't reach the
+producer. It answers only from [`chatbot/data/faq.md`](chatbot/data/faq.md) and says so when it doesn't know. It
+can't change bookings or pass messages on, and sends anything urgent to a person. It runs as a separate Python service
+(FastAPI, LangChain, ChromaDB, Redis); setup, deployment and how to edit the FAQ are in
+[`chatbot/README.md`](chatbot/README.md). The site shows the icon only when the repository variable `VITE_CHATBOT_URL` is set.
+
 ## Pseudodemocracy
 
 **A web prototype, now graduating into its own [Godot](https://godotengine.org/) project.** Pseudodemocracy was built and shown here as a working proof of concept; its full source, as it stood, is preserved on the [`pseudodemocracy-archive`](https://github.com/somunaexe/Bulfighter/tree/pseudodemocracy-archive) branch as a reference for the standalone build. Everything below describes that prototype.
@@ -240,6 +250,7 @@ Watch the terminal for `*** CRASH in "..." ***` lines. To watch a bot's screen i
 
 - The frontend builds to static assets via Vite and can be deployed to any static host.
 - The email/contact backend (Nodemailer) is packaged in `nodemailer-layer/` for deployment as an AWS Lambda layer.
+- The chatbot (`chatbot/`) deploys separately, e.g. to Railway with root directory `/chatbot`.
 - CI/CD is handled via GitHub Actions workflows in `.github/workflows/`.
 
 ## License

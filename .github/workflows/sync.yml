@@ -19,6 +19,9 @@ jobs:
 
       - name: Build
         run: rm -rf dist && npm run build
+        env:
+          # The chatbot service's public URL (a repo variable, not a secret). Empty = no chat icon.
+          VITE_CHATBOT_URL: ${{ vars.VITE_CHATBOT_URL }}
         
       - name: Configure AWS credentials for authorization
         uses: aws-actions/configure-aws-credentials@v2

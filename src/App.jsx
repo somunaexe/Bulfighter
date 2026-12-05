@@ -3,6 +3,8 @@ import { navLinks } from "./constants/index.js"
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
 import CookieNotice from './components/CookieNotice.jsx'
+import ChatWidget from './components/ChatWidget.jsx'
+import { isChatConfigured } from './lib/chatClient.js'
 const App = () => {
   return (
     <main className="max-w-7xl mx-auto min-h-screen flex flex-col">
@@ -14,7 +16,8 @@ const App = () => {
         <Contact />
       </div>
       <Footer />
-      <CookieNotice />
+      <CookieNotice reserveChatSpace={isChatConfigured} />
+      {isChatConfigured && <ChatWidget />}
     </main>
   )
 }

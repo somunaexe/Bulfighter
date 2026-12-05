@@ -28,6 +28,9 @@ export default {
           600: 'rgb(var(--color-white-600) / <alpha-value>)',
           500: 'rgb(var(--color-white-500) / <alpha-value>)',
         },
+        // Semantic accent: orange in light mode, pink in dark (see --theme-accent in index.css).
+        accent: 'rgb(var(--theme-accent) / <alpha-value>)',
+        'on-accent': '#FFFFFF',
         // Brand palette - the single source of truth for accent colors.
         // Reference these (brand-pink/brand-orange/brand-red) instead of
         // one-off hex codes so the whole site stays in sync.
