@@ -38,11 +38,13 @@ const Contact = () => {
         setForm({ ...form, [name]: value })
     }
 
-    const handleOrderChange = (e) => {
-        const orderArray = Array.from(e.target.files)
-        setOrders(orderArray)
-        console.log(orders)
-    }
+    // Commented out along with the Food Order History field below - can be
+    // repurposed later.
+    // const handleOrderChange = (e) => {
+    //     const orderArray = Array.from(e.target.files)
+    //     setOrders(orderArray)
+    //     console.log(orders)
+    // }
 
     const handleSpotifyChange = (e) => {
         const spotifyArray = Array.from(e.target.files)
@@ -278,10 +280,12 @@ const Contact = () => {
                         />
                     </label>
 
+                    {/* Hot takes and Food Order History fields - commented out,
+                        not deleted, so they can be repurposed later.
                     <label className="space-y-3">
                         <p className="field-label"><b>Hot takes</b></p>
-                        <textarea type="text" name="takes" value={form.takes} onChange={handleChange} rows={5} 
-                            className="field-input" 
+                        <textarea type="text" name="takes" value={form.takes} onChange={handleChange} rows={5}
+                            className="field-input"
                             placeholder="Please write your 3 hot takes, each on a new line"
                         />
                     </label>
@@ -295,6 +299,7 @@ const Contact = () => {
                         </p>
                         <input type="file" accept="image/*,video/*" multiple name="orders" onChange={handleOrderChange} ref={orderInputRef} className="field-input" />
                     </label>
+                    */}
 
                     {/* Separate from the onboarding-sheet checkbox below: that one is
                         about understanding the show, this one is the actual informed
