@@ -142,29 +142,35 @@ const OnboardingModal = ({ isOpen, onClose }) => {
 
                     <Section title="What's the show about?">
                         <p>
-                            This is a social video series where real people <b className="text-white-800">rank or match
-                            people to items from creative topics</b>, like:
+                            Bulfighter makes a handful of recurring social game and debate formats. Depending on what
+                            you apply for, you could be cast on any of these:
                         </p>
-                        <List items={CURRENT_CASTING_TOPICS} />
+                        <ul className="list-disc list-outside pl-5 space-y-1">
+                            {CURRENT_CASTING_TOPICS.map(({ name, blurb }) => (
+                                <li key={name}>
+                                    <b className="text-white-800">{name}</b> - {blurb}
+                                </li>
+                            ))}
+                        </ul>
                         <p className="italic">
-                            If you applied for one of the topics above and don&apos;t get casted for it, you&apos;ll be
+                            If you applied for one of the formats above and don&apos;t get casted for it, you may be
                             casted for another - so rest assured, everyone will be on YouTube.
                         </p>
                         <p className="italic">
-                            <b className="not-italic text-white-800">Note:</b> jokes may be made by or toward the panel or
-                            contestants - all in good fun and for entertainment. Please don&apos;t take anything
-                            personally, everyone is here to have a laugh and enjoy the show!
+                            <b className="not-italic text-white-800">Note:</b> jokes may be made by or toward the cast -
+                            all in good fun and for entertainment. Please don&apos;t take anything personally, everyone
+                            is here to have a laugh and enjoy the show!
                         </p>
-                        <p className="font-semibold text-white-800 pt-2">Contestants will earn:</p>
+                        <p className="font-semibold text-white-800 pt-2">Everyone cast gets:</p>
                         <List items={['Exposure from the video', 'Food and drinks will be served too']} />
                     </Section>
 
                     <Section title="What will I be doing?">
                         <List items={[
-                            'Be filmed with other participants using phones and microphones',
-                            'Share or react to creative content (e.g. screenshots, outfits, etc.)',
-                            'Possibly be matched or ranked in some way based on what you shared',
-                            'Ask or answer creative questions',
+                            'Be filmed with other cast members using phones and microphones',
+                            'Share your honest reactions, opinions, or stories - the exact activity depends on the format (debating a dilemma, writing a secret rule, telling a personal story, teaching a lesson, and so on)',
+                            'Possibly be ranked, matched, or guessed about by others, depending on the format',
+                            'Answer questions you won’t always see coming',
                         ]}
                         />
                     </Section>
