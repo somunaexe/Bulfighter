@@ -137,7 +137,7 @@ const OnboardingModal = ({ isOpen, onClose }) => {
 
                     <p className="text-white-600 mt-4">
                         This sheet tells you everything you need to know before we film, so you&apos;re 100% clear on how
-                        things work. This isn&apos;t a legal contract, but a form of transparency - please read it carefully.
+                        things work.
                     </p>
 
                     <Section title="What's the show about?">
@@ -160,6 +160,10 @@ const OnboardingModal = ({ isOpen, onClose }) => {
                             <b className="not-italic text-white-800">Note:</b> jokes may be made by or toward the cast -
                             all in good fun and for entertainment. Please don&apos;t take anything personally, everyone
                             is here to have a laugh and enjoy the show!
+                        </p>
+                        <p>
+                            That&apos;s not everything either - we&apos;ve got more formats in the works that
+                            haven&apos;t been announced yet, and we&apos;re gearing up to branch into films too.
                         </p>
                     </Section>
 
