@@ -13,7 +13,7 @@ export const CURRENT_CASTING_TOPICS = [
     // },
     {
         name: 'Daily Dilemma',
-        blurb: 'A debate show - you hear a messy real-life situation where nobody is completely innocent, and argue out who was wrong.',
+        blurb: 'A debate show - you hear a messy, relatable situation where nobody is completely innocent, and argue out who was wrong.',
     },
     {
         name: 'My Canon Event',
