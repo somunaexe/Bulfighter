@@ -5,10 +5,12 @@
 // detailed cast/guest guide that selected participants get separately; this
 // is just the one-line version so applicants know what they're applying for.
 export const CURRENT_CASTING_TOPICS = [
-    {
-        name: 'Rank & Match',
-        blurb: 'A panel ranks your stuff (playlists, outfits, screenshots) anonymously, then tries to guess whose is whose.',
-    },
+    // Paused for now - commented out, not deleted, so it's easy to bring
+    // back.
+    // {
+    //     name: 'Rank & Match',
+    //     blurb: 'A panel ranks your stuff (playlists, outfits, screenshots) anonymously, then tries to guess whose is whose.',
+    // },
     {
         name: 'Daily Dilemma',
         blurb: 'An "Am I the Asshole?"-style debate - you hear a messy real-life situation and argue out who was wrong.',
@@ -25,10 +27,12 @@ export const CURRENT_CASTING_TOPICS = [
         name: 'Cupid or Dupid',
         blurb: 'A secret compliment-writer and a secret roast-writer, and everyone guessing who wrote what about them.',
     },
-    {
-        name: 'Everyone Is a Main Character',
-        blurb: "A satirical interview where you're treated like an A-list celebrity, no matter what you've actually done.",
-    },
+    // Paused for now - commented out, not deleted, so it's easy to bring
+    // back.
+    // {
+    //     name: 'Everyone Is a Main Character',
+    //     blurb: "A satirical interview where you're treated like an A-list celebrity, no matter what you've actually done.",
+    // },
     {
         name: 'Dictator Rules',
         blurb: "You secretly write the rules you'd enforce as a dictator, then the table argues them and guesses who wrote what.",
