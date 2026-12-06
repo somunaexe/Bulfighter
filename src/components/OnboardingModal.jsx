@@ -161,8 +161,6 @@ const OnboardingModal = ({ isOpen, onClose }) => {
                             all in good fun and for entertainment. Please don&apos;t take anything personally, everyone
                             is here to have a laugh and enjoy the show!
                         </p>
-                        <p className="font-semibold text-white-800 pt-2">Everyone cast gets:</p>
-                        <List items={['Exposure from the video', 'Food and drinks will be served too']} />
                     </Section>
 
                     <Section title="What will I be doing?">
