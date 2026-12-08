@@ -5,8 +5,11 @@ const STORAGE_KEY = 'ram_theme'
 // Same two files index.html's bootstrap script picks between on first paint
 // - kept in sync here so toggling later doesn't just update data-theme but
 // leave the tab icon on whichever theme the page happened to load with.
-const FAVICON_LIGHT = 'assets/bulfighter-logo1.png'
-const FAVICON_DARK = 'assets/bulfighter-logo1-dark.png'
+// Root-relative (leading slash): a plain "assets/..." path resolves against
+// the current route, not the site root, so toggling the theme while on
+// /admin/* would have requested /admin/assets/... instead.
+const FAVICON_LIGHT = '/assets/bulfighter-logo1.png'
+const FAVICON_DARK = '/assets/bulfighter-logo1-dark.png'
 
 const getInitialTheme = () => (localStorage.getItem(STORAGE_KEY) === 'dark' ? 'dark' : 'light')
 
