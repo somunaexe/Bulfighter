@@ -2,8 +2,8 @@ import { socialLinks } from "../constants"
 import { YoutubeIcon, TiktokIcon, InstagramIcon, SnapchatIcon } from "./SocialIcons.jsx"
 
 const socialIcons = {
-    Youtube: YoutubeIcon,
-    Tiktok: TiktokIcon,
+    YouTube: YoutubeIcon,
+    TikTok: TiktokIcon,
     Instagram: InstagramIcon,
     Snapchat: SnapchatIcon,
 }

@@ -216,7 +216,7 @@ const Contact = () => {
             <div className="contact-container">
                 <h3 className="head-text">Join Us</h3>
                 <p className="text-lg text-white-600 mt-3">
-                    If you would like come on Bulfighter or join the crew, please fill the form below❗️
+                    If you would like to come on Bulfighter or join the crew, please fill the form below❗️
                 </p><br></br>
                 {/* CONFIRMATION OR FAILURE MESSAGE */}
                 {message && (
