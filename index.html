@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="assets/bulfighter-logo1.png" />
+    <link rel="icon" type="image/png" href="/assets/bulfighter-logo1.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bulfighter</title>
     <meta
@@ -39,11 +39,15 @@
         // Runs before React mounts, same as the data-theme line above, so the
         // tab icon matches the theme from the very first paint instead of
         // flashing the light-mode one first. useTheme.js keeps this in sync
-        // afterward whenever the user actually toggles the theme.
+        // afterward whenever the user actually toggles the theme. Root-
+        // relative (leading slash): a plain "assets/..." path resolves
+        // against the CURRENT route (e.g. /admin/interests), not the site
+        // root, so on any page other than "/" the browser requested
+        // /admin/assets/... - a 404, leaving no tab icon at all.
         document.querySelector('link[rel="icon"]').href =
           theme === 'dark'
-            ? 'assets/bulfighter-logo1-dark.png'
-            : 'assets/bulfighter-logo1.png';
+            ? '/assets/bulfighter-logo1-dark.png'
+            : '/assets/bulfighter-logo1.png';
       })();
     </script>
   </head>
