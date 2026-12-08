@@ -155,7 +155,7 @@ const ConsentForm = () => {
       <div className="relative min-h-screen flex items-center justify-center flex-col py-10 bg-black-300/90 rounded-lg shadow-2xl backdrop-blur-md">
         <div className="contact-container">
           <h3 className="head-text">✨Consent to shoot✨</h3>
-          <p className="text-lg text-justify mt-3 text-white-600">
+          <p className="text-lg text-left mt-3 text-white-600">
             We know you&apos;ve told us this before 😅 but please fill the form
             to confirm your casting. Check that all information,{' '}
             <b>especially your age</b>, is accurate before consenting.
