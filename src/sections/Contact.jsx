@@ -1,5 +1,5 @@
 import { useRef, useState, useEffect } from 'react';
-import DVDLogo from '../components/DVDLogo.jsx';
+// import DVDLogo from '../components/DVDLogo.jsx';
 // import base64Orders from '../components/FoodOrders.jsx';
 import ConfirmModal from '../components/ConfirmModal.jsx';
 import OnboardingModal from '../components/OnboardingModal.jsx';
@@ -46,18 +46,20 @@ const Contact = () => {
   //     console.log(orders)
   // }
 
-  const handleSpotifyChange = (e) => {
-    const spotifyArray = Array.from(e.target.files);
-    setSpotify(spotifyArray);
-    console.log(spotify);
-  };
+  // Commented out along with the Spotify Wrapped field below - can be
+  // repurposed later.
+  // const handleSpotifyChange = (e) => {
+  //     const spotifyArray = Array.from(e.target.files)
+  //     setSpotify(spotifyArray)
+  //     console.log(spotify)
+  // }
 
   const handleFileUpload = async (urls, fileSec) => {
     setUploading(true);
 
     await Promise.all(
       urls.map(async ({ fileName, url }) => {
-        return new Promise((resolve, reject) => {
+        return new Promise((resolve) => {
           const xhr = new XMLHttpRequest();
 
           xhr.open('PUT', url);
