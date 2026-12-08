@@ -37,12 +37,12 @@ export const adminLinks = [
 export const socialLinks = [
   {
     id: 1,
-    name: 'Youtube',
+    name: 'YouTube',
     href: 'https://www.youtube.com/@Bulfighter',
   },
   {
     id: 2,
-    name: 'Tiktok',
+    name: 'TikTok',
     href: 'https://www.tiktok.com/@bul.fighter',
   },
   {

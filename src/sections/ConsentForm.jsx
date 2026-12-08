@@ -153,7 +153,7 @@ const ConsentForm = () => {
             
             <div className="contact-container">
                 <h3 className="head-text">✨Consent to shoot✨</h3>
-                <p className="text-lg text-justify mt-3 text-white-600">We know you've told us this before 😅 but please fill the form to confirm your casting. Check that all information, <b>especially your age</b> is accurate before consenting.</p>
+                <p className="text-lg text-justify mt-3 text-white-600">We know you've told us this before 😅 but please fill the form to confirm your casting. Check that all information, <b>especially your age</b>, is accurate before consenting.</p>
                 <br></br>
                 <p className='font-semibold text-white-600'>The guarantor should please bring his/her ID on the day to confirm their identity❗️</p>
                 
