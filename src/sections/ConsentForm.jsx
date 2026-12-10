@@ -199,7 +199,7 @@ const ConsentForm = () => {
             <label className="space-y-3">
               <p className="field-label">
                 Age <span className="text-red-500">* </span>(if under 18, you
-                must come with a legal guardian and fill their information in
+                must come with a trusted adult and fill their information in
                 this form)
               </p>
               <input
@@ -275,7 +275,7 @@ const ConsentForm = () => {
               <>
                 <label className="space-y-3">
                   <p className="field-label">
-                    Guardian&apos;s Full Name{' '}
+                    Trusted Adult&apos;s Full Name{' '}
                     <span className="text-red-500">*</span>
                   </p>
                   <input
@@ -291,7 +291,7 @@ const ConsentForm = () => {
 
                 <label className="space-y-3">
                   <p className="field-label">
-                    Guardian&apos;s Age{' '}
+                    Trusted Adult&apos;s Age{' '}
                     <span className="text-red-500">
                       *{' '}
                       {form.guardianAge < 18 && (
@@ -317,7 +317,7 @@ const ConsentForm = () => {
 
                 <label className="space-y-3">
                   <p className="field-label">
-                    Guardian&apos;s Email address{' '}
+                    Trusted Adult&apos;s Email address{' '}
                     <span className="text-red-500">*</span>
                   </p>
                   <input
@@ -333,7 +333,7 @@ const ConsentForm = () => {
 
                 <label className="space-y-3">
                   <p className="field-label">
-                    Guardian&apos;s Phone Number (include the country code)
+                    Trusted Adult&apos;s Phone Number (include the country code)
                   </p>
                   <input
                     type="tel"
@@ -346,7 +346,7 @@ const ConsentForm = () => {
                 </label>
 
                 <label className="space-y-3">
-                  <p className="field-label">Guardian&apos;s Allergies</p>
+                  <p className="field-label">Trusted Adult&apos;s Allergies</p>
                   <input
                     type="text"
                     name="guardianAllergies"
@@ -365,8 +365,8 @@ const ConsentForm = () => {
                         (including promotional use, per the expert review), allergy
                         info being used only to cater safely, and personal-data
                         processing generally (Terms & Privacy Policy) - and is phrased
-                        for the guardian specifically when they're the one consenting
-                        on a minor's behalf. */}
+                        for the trusted adult specifically when they're the
+                        one consenting on a minor's behalf. */}
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
@@ -378,13 +378,13 @@ const ConsentForm = () => {
               <span className="text-white-600">
                 {Number(form.age) < 18 ? (
                   <>
-                    As the participant&apos;s parent/legal guardian, I consent
-                    to their being filmed, and to Bulfighter editing and
-                    publishing the resulting footage, including for promotional
-                    activities on our social media. I also consent to Bulfighter
-                    processing our personal data, including using any allergy
-                    information we provide solely to cater food and drinks
-                    safely on the day, as described in the{' '}
+                    As the participant&apos;s trusted adult, I consent to their
+                    being filmed, and to Bulfighter editing and publishing the
+                    resulting footage, including for promotional activities on
+                    our social media. I also consent to Bulfighter processing
+                    our personal data, including using any allergy information
+                    we provide solely to cater food and drinks safely on the
+                    day, as described in the{' '}
                     <a
                       href="/terms"
                       target="_blank"
