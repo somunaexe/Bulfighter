@@ -41,14 +41,18 @@ const Consents = () => {
                   <th className="table-head-cell">Social(s)</th>
                   <th className="table-head-cell">Allergies</th>
 
-                  {/* GUARDIAN INFORMATION */}
-                  <th className="table-head-cell">Guardian&apos;s Name</th>
-                  <th className="table-head-cell">Guardian&apos;s Age</th>
-                  <th className="table-head-cell">Guardian&apos;s Email</th>
+                  {/* TRUSTED ADULT INFORMATION */}
+                  <th className="table-head-cell">Trusted Adult&apos;s Name</th>
+                  <th className="table-head-cell">Trusted Adult&apos;s Age</th>
                   <th className="table-head-cell">
-                    Guardian&apos;s Phone Number
+                    Trusted Adult&apos;s Email
                   </th>
-                  <th className="table-head-cell">Guardian&apos;s Allergies</th>
+                  <th className="table-head-cell">
+                    Trusted Adult&apos;s Phone Number
+                  </th>
+                  <th className="table-head-cell">
+                    Trusted Adult&apos;s Allergies
+                  </th>
                 </tr>
               </thead>
               <tbody>
